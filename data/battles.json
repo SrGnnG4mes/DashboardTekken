@@ -1,7 +1,163 @@
 {
-  "updatedAt": "2026-11-28T20:08:12.645Z",
-  "count": 321,
+  "updatedAt": "2026-11-29T07:31:03.739Z",
+  "count": 327,
   "battles": [
+    {
+      "id": "2026-11-28T00:31:34Z-3gdnmA5Dyq6Q-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-11-28T00:31:34.000Z",
+      "type": "Partida de sala",
+      "stage": "Fallen Destiny",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "ZukiDragon",
+        "polarisId": "3gdnmA5Dyq6Q",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction III",
+        "tekkenPower": 380187,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-11-28T00:29:10Z-3gdnmA5Dyq6Q-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-11-28T00:29:10.000Z",
+      "type": "Partida de sala",
+      "stage": "Fallen Destiny",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "ZukiDragon",
+        "polarisId": "3gdnmA5Dyq6Q",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction III",
+        "tekkenPower": 380187,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-11-27T23:32:52Z-38A89ANqJyN4-4LgJeEJMBh8T",
+      "account": "38A89ANqJyN4",
+      "date": "2026-11-27T23:32:52.000Z",
+      "type": "Partida de sala",
+      "stage": "Midnight Siege",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "LKreis7777",
+        "polarisId": "4LgJeEJMBh8T",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 390258,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-11-27T23:29:47Z-38A89ANqJyN4-4LgJeEJMBh8T",
+      "account": "38A89ANqJyN4",
+      "date": "2026-11-27T23:29:47.000Z",
+      "type": "Partida de sala",
+      "stage": "Midnight Siege",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "LKreis7777",
+        "polarisId": "4LgJeEJMBh8T",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 390258,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-11-27T23:23:07Z-3gdnmA5Dyq6Q-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-11-27T23:23:07.000Z",
+      "type": "Partida de sala",
+      "stage": "Elegant Palace",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "ZukiDragon",
+        "polarisId": "3gdnmA5Dyq6Q",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction III",
+        "tekkenPower": 380187,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-11-27T23:20:57Z-3gdnmA5Dyq6Q-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-11-27T23:20:57.000Z",
+      "type": "Partida de sala",
+      "stage": "Elegant Palace",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "ZukiDragon",
+        "polarisId": "3gdnmA5Dyq6Q",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction III",
+        "tekkenPower": 380187,
+        "rounds": 3
+      }
+    },
     {
       "id": "2026-11-27T03:44:34Z-38A89ANqJyN4-42diB7bqTNJJ",
       "account": "38A89ANqJyN4",
