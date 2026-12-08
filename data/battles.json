@@ -1,7 +1,111 @@
 {
-  "updatedAt": "2026-12-08T02:03:34.311Z",
-  "count": 363,
+  "updatedAt": "2026-12-08T18:32:42.848Z",
+  "count": 367,
   "battles": [
+    {
+      "id": "2026-12-07T18:30:54Z-38A89ANqJyN4-42diB7bqTNJJ",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-07T18:30:54.000Z",
+      "type": "Partida de sala",
+      "stage": "Seaside Resort",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "PAC | LadsLopes",
+        "polarisId": "42diB7bqTNJJ",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 422820,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-07T18:27:47Z-38A89ANqJyN4-42diB7bqTNJJ",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-07T18:27:47.000Z",
+      "type": "Partida de sala",
+      "stage": "Seaside Resort",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "PAC | LadsLopes",
+        "polarisId": "42diB7bqTNJJ",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 422820,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-07T18:15:55Z-38A89ANqJyN4-4gyH6MEJai88",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-07T18:15:55.000Z",
+      "type": "Partida de sala",
+      "stage": "Celebration On The Seine",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "PAC | Perdes",
+        "polarisId": "4gyH6MEJai88",
+        "region": "Americas",
+        "char": "Bryan",
+        "dan": "God of Destruction II",
+        "tekkenPower": 381168,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-07T18:13:22Z-38A89ANqJyN4-4gyH6MEJai88",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-07T18:13:22.000Z",
+      "type": "Partida de sala",
+      "stage": "Celebration On The Seine",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "PAC | Perdes",
+        "polarisId": "4gyH6MEJai88",
+        "region": "Americas",
+        "char": "Bryan",
+        "dan": "God of Destruction II",
+        "tekkenPower": 381168,
+        "rounds": 3
+      }
+    },
     {
       "id": "2026-12-03T22:06:50Z-38A89ANqJyN4-63JBE9HimGBB",
       "account": "38A89ANqJyN4",
