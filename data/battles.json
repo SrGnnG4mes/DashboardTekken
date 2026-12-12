@@ -1,7 +1,189 @@
 {
-  "updatedAt": "2026-12-11T15:11:12.383Z",
-  "count": 394,
+  "updatedAt": "2026-12-12T09:38:41.540Z",
+  "count": 401,
   "battles": [
+    {
+      "id": "2026-12-11T00:22:17Z-38A89ANqJyN4-4yYAtJErB6hG",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-11T00:22:17.000Z",
+      "type": "Partida rápida",
+      "stage": "Sanctum",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "Sok0m0cudihome",
+        "polarisId": "4yYAtJErB6hG",
+        "region": "Americas",
+        "char": "Lili",
+        "dan": "God of Destruction I",
+        "tekkenPower": 347091,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-11T00:15:48Z-2YMq9DGFY4B2-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-11T00:15:48.000Z",
+      "type": "Partida rápida",
+      "stage": "Descent into Subconscious",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "Duda Hortifruti",
+        "polarisId": "2YMq9DGFY4B2",
+        "region": "Americas",
+        "char": "Raven",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 393371,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-11T00:12:53Z-2YMq9DGFY4B2-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-11T00:12:53.000Z",
+      "type": "Partida rápida",
+      "stage": "Descent into Subconscious",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "Duda Hortifruti",
+        "polarisId": "2YMq9DGFY4B2",
+        "region": "Americas",
+        "char": "Raven",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 393371,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-11T00:09:00Z-2YMq9DGFY4B2-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-11T00:09:00.000Z",
+      "type": "Partida rápida",
+      "stage": "Celebration On The Seine",
+      "win": true,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 3
+      },
+      "opp": {
+        "name": "Duda Hortifruti",
+        "polarisId": "2YMq9DGFY4B2",
+        "region": "Americas",
+        "char": "Raven",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 393371,
+        "rounds": 0
+      }
+    },
+    {
+      "id": "2026-12-11T00:06:04Z-2YMq9DGFY4B2-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-11T00:06:04.000Z",
+      "type": "Partida rápida",
+      "stage": "Celebration On The Seine",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 2
+      },
+      "opp": {
+        "name": "Duda Hortifruti",
+        "polarisId": "2YMq9DGFY4B2",
+        "region": "Americas",
+        "char": "Raven",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 393371,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-11T00:02:10Z-2YMq9DGFY4B2-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-11T00:02:10.000Z",
+      "type": "Partida rápida",
+      "stage": "Celebration On The Seine",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 2
+      },
+      "opp": {
+        "name": "Duda Hortifruti",
+        "polarisId": "2YMq9DGFY4B2",
+        "region": "Americas",
+        "char": "Raven",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 393371,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-10T23:57:39Z-38A89ANqJyN4-22af4T9hgF3Y",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-10T23:57:39.000Z",
+      "type": "Partida rápida",
+      "stage": "Genmaji Temple",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "VIPERS|MYSTIC",
+        "polarisId": "22af4T9hgF3Y",
+        "region": "Americas",
+        "char": "Nina",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 398771,
+        "rounds": 3
+      }
+    },
     {
       "id": "2026-12-08T01:59:28Z-38A89ANqJyN4-63JBE9HimGBB",
       "account": "38A89ANqJyN4",
