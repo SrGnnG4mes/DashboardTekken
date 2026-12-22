@@ -1,7 +1,345 @@
 {
-  "updatedAt": "2026-12-21T15:29:23.006Z",
-  "count": 480,
+  "updatedAt": "2026-12-22T00:39:40.039Z",
+  "count": 493,
   "battles": [
+    {
+      "id": "2026-12-20T17:10:08Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T17:10:08.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T17:07:39Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T17:07:39.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T17:04:33Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T17:04:33.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T17:01:25Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T17:01:25.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:58:39Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:58:39.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:56:32Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:56:32.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:53:06Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:53:06.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:51:04Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:51:04.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:48:47Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:48:47.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:46:50Z-4qbHbmQJqbMr-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:46:50.000Z",
+      "type": "Partida de sala",
+      "stage": "Yakushima",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "VIPERSMassacote",
+        "polarisId": "4qbHbmQJqbMr",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction IV",
+        "tekkenPower": 389575,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:42:07Z-5e9Rn73RHAEM-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:42:07.000Z",
+      "type": "Partida rápida",
+      "stage": "Coliseum of Fate",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Kazuya",
+        "dan": "God of Destruction",
+        "tekkenPower": 370433,
+        "rounds": 2
+      },
+      "opp": {
+        "name": "MatheusTL",
+        "polarisId": "5e9Rn73RHAEM",
+        "region": "Americas",
+        "char": "Eddy",
+        "dan": "God of Destruction III",
+        "tekkenPower": 367480,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:38:26Z-5e9Rn73RHAEM-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:38:26.000Z",
+      "type": "Partida rápida",
+      "stage": "Coliseum of Fate",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Kazuya",
+        "dan": "God of Destruction",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "MatheusTL",
+        "polarisId": "5e9Rn73RHAEM",
+        "region": "Americas",
+        "char": "Eddy",
+        "dan": "God of Destruction III",
+        "tekkenPower": 367480,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-20T16:34:42Z-4eaFAqE9FAjn-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-20T16:34:42.000Z",
+      "type": "Partida rápida",
+      "stage": "Celebration On The Seine",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Kazuya",
+        "dan": "God of Destruction",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "Amendoinn",
+        "polarisId": "4eaFAqE9FAjn",
+        "region": "Americas",
+        "char": "Lars",
+        "dan": "God of Destruction",
+        "tekkenPower": 403008,
+        "rounds": 3
+      }
+    },
     {
       "id": "2026-12-19T23:48:58Z-38A89ANqJyN4-42diB7bqTNJJ",
       "account": "38A89ANqJyN4",
