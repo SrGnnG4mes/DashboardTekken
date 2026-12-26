@@ -1,7 +1,293 @@
 {
-  "updatedAt": "2026-12-26T13:10:21.061Z",
-  "count": 514,
+  "updatedAt": "2026-12-26T21:52:57.862Z",
+  "count": 525,
   "battles": [
+    {
+      "id": "2026-12-25T19:48:18Z-4gqfbDidH2G8-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:48:18.000Z",
+      "type": "Partida de sala",
+      "stage": "Arena Underground",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "RNG mrpato",
+        "polarisId": "4gqfbDidH2G8",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 404780,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:46:35Z-4gqfbDidH2G8-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:46:35.000Z",
+      "type": "Partida de sala",
+      "stage": "Arena Underground",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "RNG mrpato",
+        "polarisId": "4gqfbDidH2G8",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 404780,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:33:19Z-4gqfbDidH2G8-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:33:19.000Z",
+      "type": "Partida de sala",
+      "stage": "Rebel Hangar",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "RNG mrpato",
+        "polarisId": "4gqfbDidH2G8",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 404780,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:31:28Z-4gqfbDidH2G8-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:31:28.000Z",
+      "type": "Partida de sala",
+      "stage": "Rebel Hangar",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "RNG mrpato",
+        "polarisId": "4gqfbDidH2G8",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 404780,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:23:48Z-4gqfbDidH2G8-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:23:48.000Z",
+      "type": "Partida de sala",
+      "stage": "Arena",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "RNG mrpato",
+        "polarisId": "4gqfbDidH2G8",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 404780,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:21:48Z-4gqfbDidH2G8-38A89ANqJyN4",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:21:48.000Z",
+      "type": "Partida de sala",
+      "stage": "Arena",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "RNG mrpato",
+        "polarisId": "4gqfbDidH2G8",
+        "region": "Americas",
+        "char": "Feng",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 404780,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:12:58Z-38A89ANqJyN4-42diB7bqTNJJ",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:12:58.000Z",
+      "type": "Partida de sala",
+      "stage": "Rebel Hangar",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "PAC | LadsLopes",
+        "polarisId": "42diB7bqTNJJ",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 422880,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:08:31Z-38A89ANqJyN4-42diB7bqTNJJ",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:08:31.000Z",
+      "type": "Partida de sala",
+      "stage": "Baobab Horizon",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 0
+      },
+      "opp": {
+        "name": "PAC | LadsLopes",
+        "polarisId": "42diB7bqTNJJ",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 422880,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:06:02Z-38A89ANqJyN4-42diB7bqTNJJ",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:06:02.000Z",
+      "type": "Partida de sala",
+      "stage": "Baobab Horizon",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 1
+      },
+      "opp": {
+        "name": "PAC | LadsLopes",
+        "polarisId": "42diB7bqTNJJ",
+        "region": "Americas",
+        "char": "King",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 422880,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T19:01:39Z-38A89ANqJyN4-42diB7bqTNJJ",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T19:01:39.000Z",
+      "type": "Partida de sala",
+      "stage": "Fallen Destiny",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 2
+      },
+      "opp": {
+        "name": "PAC | LadsLopes",
+        "polarisId": "42diB7bqTNJJ",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 422880,
+        "rounds": 3
+      }
+    },
+    {
+      "id": "2026-12-25T18:58:12Z-38A89ANqJyN4-42diB7bqTNJJ",
+      "account": "38A89ANqJyN4",
+      "date": "2026-12-25T18:58:12.000Z",
+      "type": "Partida de sala",
+      "stage": "Fallen Destiny",
+      "win": false,
+      "me": {
+        "name": "PAC | BushinFRV",
+        "polarisId": "38A89ANqJyN4",
+        "region": "Americas",
+        "char": "Dragunov",
+        "dan": "God of Destruction II",
+        "tekkenPower": 370433,
+        "rounds": 2
+      },
+      "opp": {
+        "name": "PAC | LadsLopes",
+        "polarisId": "42diB7bqTNJJ",
+        "region": "Americas",
+        "char": "Armor King",
+        "dan": "God of Destruction VI",
+        "tekkenPower": 422880,
+        "rounds": 3
+      }
+    },
     {
       "id": "2026-12-23T23:56:09Z-38A89ANqJyN4-5tYHyh4Mgn2E",
       "account": "38A89ANqJyN4",
